@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Playground</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <div class="shipping-banner">
+        <p>ENVÍO GRATIS PEDIDOS INTERNACIONALES </p>
+    </div>
+    <header class="header">
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <h1 class="logo">CREATIVE </h1>
+        <nav class="nav" id="mainNav">
+            <a href="#" class="nav-item">CAMISETAS & TOPS</a>
+            <a href="#" class="nav-item">ACCESORIOS</a>
+            <a href="#" class="nav-item">GORRAS</a>
+            <a href="#" class="nav-item">CAMISAS & POLOS</a>
+            <a href="#" class="nav-item">PANTALONES</a>
+            <a href="#" class="nav-item">SUDADERAS</a>
+            <a href="#" class="nav-item cart-icon" id="cartIcon">🛒 <span class="cart-count">0</span></a>
+        </nav>
+    </header>
+
+   
+    <section class="hero">
+        <h2 class="hero-title">SHOP THE LOOK</h2>
+        <p class="hero-subtitle">BACK TO 90'S - STRIKEBALL - ALL</p>
+        <button class="btn btn-primary">SHOP NOW</button>
+    </section>
+
+    
+    <section class="featured-products">
+        <div class="section-header">
+            <h2>CREATE STRIKEBALL</h2>
+            <a href="#" class="view-all">VIEW ALL</a>
+        </div>
+        
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image">MOMACO SUMMER SHIRT</div>
+                <h3 class="product-title">MOMACO SUMMER SHIRT</h3>
+                <p class="product-price">€69,69</p>
+                <button class="btn btn-add-cart" data-id="1" data-name="MOMACO SUMMER SHIRT" data-price="69.69">Añadir al carrito</button>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">GOLD COAST SHIRT</div>
+                <h3 class="product-title">GOLD COAST SHIRT</h3>
+                <p class="product-price">€69,69</p>
+                <button class="btn btn-add-cart" data-id="2" data-name="GOLD COAST SHIRT" data-price="69.69">Añadir al carrito</button>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">CASABLANCA STRIPES SHIRT</div>
+                <h3 class="product-title">CASABLANCA STRIPES SHIRT</h3>
+                <p class="product-price">€69,69</p>
+                <button class="btn btn-add-cart" data-id="3" data-name="CASABLANCA STRIPES SHIRT" data-price="69.69">Añadir al carrito</button>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">BLUE OCEAN POLO</div>
+                <h3 class="product-title">BLUE OCEAN POLO</h3>
+                <p class="product-price">€59,69</p>
+                <button class="btn btn-add-cart" data-id="4" data-name="BLUE OCEAN POLO" data-price="59.69">Añadir al carrito</button>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="strikeball-section">
+        <h2>STRIKEBALL</h2>
+        <p class="strikeball-desc">SIZE<br>Doesn't Matter it's all about Balls.</p>
+        <button class="btn btn-primary">SHOP NOW</button>
+        
+        <div class="category-links">
+            <a href="#">CAMISETAS & TOPS</a>
+            <a href="#">ACCESORIES</a>
+            <a href="#">PANTALONES</a>
+            <a href="#">CAMISAS Y POLOS</a>
+            <a href="#">Ver todo</a>
+        </div>
+    </section>
+
+    
+    <section class="newsletter">
+        <h2>ENTÉRATE SIEMPRE DE LAS ÚLTIMAS NOVEDADES, DROPS EXCLUSIVOS Y MUCHO MÁS.</h2>
+        <form class="newsletter-form">
+            <input type="email" placeholder="Correo electrónico" required>
+            <button type="submit">Suscribirse</button>
+        </form>
+        <p class="newsletter-disclaimer">Al registrarte, aceptas recibir correos electrónicos de marketing. Consulta nuestra Política de privacidad y nuestros Términos del Servicio para obtener más información. Puedes ejercer tus derechos y obtener más información desde nuestra política de privacidad.</p>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="footer-section">
+            <p>ESTADOS UNIDOS (EUR €) ✔ ESPAÑOL ✔</p>
+        </div>
+        
+        <div class="footer-section">
+            <p>2025 - MitiShakes</p>
+            <div class="payment-methods">
+                <span>Pay</span>
+                <span>G Pay</span>
+                <span>Bisco</span>
+                <span>VISA</span>
+            </div>
+        </div>
+        
+        <div class="footer-section">
+            <h3>LEGAL</h3>
+            <div class="legal-links">
+                <a href="#">Aviso legal</a>
+                <a href="#">Términos y condiciones</a>
+                <a href="#">Política de cookies</a>
+                <a href="#">Política de privacidad</a>
+                <a href="#">Política de Envío</a>
+                <a href="#">Bases Legales Phayco Millo</a>
+                <a href="#">Política de Devoluciones</a>
+            </div>
+        </div>
+    </footer>
+
+   
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <span class="close-cart">&times;</span>
+            <h2>Tu Carrito</h2>
+            <div class="cart-items" id="cartItems">
+              
+            </div>
+            <div class="cart-total">
+                Total: <span id="cartTotal">€0.00</span>
+            </div>
+            <button class="btn btn-checkout">Proceder al pago</button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
